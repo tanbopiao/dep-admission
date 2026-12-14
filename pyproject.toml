@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dep-admission"
+version = "0.1.0"
+description = "开源依赖准入评审算子：五道硬门槛一票否决、五问量尺三档答、三档分流判定，输入侧供应链闸门（P4 真值对账通用封装件）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["dependency", "supply-chain", "admission", "governance", "agent"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://www.huodouai.com/whitepaper/dependency-admission-checklist-20261128.html"
+
+[project.scripts]
+dep-admission = "dep_admission.__main__:main"
+
+[tool.setuptools]
+packages = ["dep_admission"]
